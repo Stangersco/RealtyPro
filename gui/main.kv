@@ -1,0 +1,195 @@
+<CreateClassPopupWindow>:
+    size_hint: .9, .9
+
+    BoxLayout:
+        orientation: 'vertical'
+        padding: 10
+        spacing: 10
+
+        Button:
+            id: dropdown_btn
+            text: 'Choose Property Type'
+            size_hint: 1, None
+            size: 1, 30
+            on_release: root.dropdown.open(self)
+
+        BoxLayout:
+            Label:
+                text: "Загальна площа (m^2):"
+                size_hint: root.LABEL_INPUT_RATIO
+            TextInput:
+                id: area_input
+                size_hint: root.INPUT_LABEL_RATIO
+                hint_text: ''
+                multiline: False
+                input_filter: "int"
+        BoxLayout:
+            Label:
+                text: "Кількість кімнат"
+                size_hint: root.LABEL_INPUT_RATIO
+            TextInput:
+                id: rooms_input
+                size_hint: root.INPUT_LABEL_RATIO
+                hint_text: ''
+                multiline: False
+                input_filter: "int"
+        BoxLayout:
+            Label:
+                text: "Адреса розташування:"
+                size_hint: root.LABEL_INPUT_RATIO
+            TextInput:
+                id: address_input
+                size_hint: root.INPUT_LABEL_RATIO
+                hint_text: ''
+                multiline: False
+        BoxLayout:
+            Label:
+                text: "Власник:"
+                size_hint: root.LABEL_INPUT_RATIO
+            TextInput:
+                id: owner_input
+                size_hint: root.INPUT_LABEL_RATIO
+                hint_text: ''
+                multiline: False
+        BoxLayout:
+            Label:
+                text: "Ціна в євро:"
+                size_hint: root.LABEL_INPUT_RATIO
+            TextInput:
+                id: cost_input
+                size_hint: root.INPUT_LABEL_RATIO
+                hint_text: ''
+                multiline: False
+                input_filter: "int"
+        BoxLayout:
+            Label:
+                text: "Площа кухні:"
+                size_hint: root.LABEL_INPUT_RATIO
+            TextInput:
+                id: kitchen_area_input
+                size_hint: root.INPUT_LABEL_RATIO
+                hint_text: ''
+                multiline: False
+                input_filter: "int"
+        BoxLayout:
+            Label:
+                text: "Площа кімнат:"
+                size_hint: root.LABEL_INPUT_RATIO
+            TextInput:
+                id: rooms_area_input
+                size_hint: root.INPUT_LABEL_RATIO
+                hint_text: ''
+                multiline: False
+                input_filter: "int"
+        BoxLayout:
+            Label:
+                text: "Стан ремонту:"
+                size_hint: root.LABEL_INPUT_RATIO
+            Button:
+                id: renovation_status_input
+                size_hint: root.INPUT_LABEL_RATIO
+                hint_text: ''
+                multiline: False
+                on_release: root.renovation_status_dropdown.open(self)
+
+        TextInput:
+            id: gallery_input
+            hint_text: 'Gallery (Yes/No)'
+            multiline: False
+            disabled: True
+
+        TextInput:
+            id: garden_size_input
+            hint_text: 'Garden size (sq.m)'
+            multiline: False
+            disabled: True
+
+        TextInput:
+            id: floor_input
+            hint_text: 'Floor'
+            multiline: False
+            disabled: True
+
+        Button:
+            text: 'Create Property'
+            on_press: root.create_property()
+
+
+<InformationBlock>:
+    orientation: "vertical"
+    Label:
+        id: key
+        text: "date"
+        size_hint: (.6, 1.0)
+        pos_hint: {'center_x': 0.5, 'center_y': 1}
+    Label:
+        id: value
+        text: "date"
+        size_hint: (.6, 1.0)
+        pos_hint: {'center_x': 0.5, 'center_y': 0}
+
+
+
+<Log>:
+    # Форма дял відображення нерухомості
+    Image:
+        id: image
+        size_hint: None, 1
+        size: 70, 1
+    InformationBlock:
+        id: type
+    InformationBlock:
+        id: area
+    InformationBlock:
+        id: rooms
+    InformationBlock:
+        id: address
+    InformationBlock:
+        id: owner
+    InformationBlock:
+        id: cost
+    InformationBlock:
+    InformationBlock:
+
+
+
+
+<ScrollLayout>:
+    spacing: 7
+    padding: (5, 5, 5, 5)
+    size_hint_y: None
+    height: self.minimum_height
+    row_default_height: 70
+    cols:1
+
+
+<MainWindow>:
+    BoxLayout:
+        orientation: "vertical"
+        BoxLayout:
+            # Верхнє меню
+            # context menu
+
+            size_hint: (1, None)
+            size: (1, 30)
+            Button:
+                text: "add"
+                on_release: root.open_create_class_popup()
+
+            Button
+
+        BoxLayout:
+            # Нижня облась, що під верзхнім меню
+            ScrollView:
+                # вікно для прокручування варіантів нерухомості
+                size_hint: (.8, 1)
+                ScrollLayout:
+                    id: scroll_layout
+                    Log
+                    Log
+
+            BoxLayout:
+                size_hint: (.2, 1)
+                Button
+
+

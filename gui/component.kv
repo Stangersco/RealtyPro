@@ -1,0 +1,459 @@
+<ResidentialLabel>:
+    # grid для всіх екземплярів жилої нерухомості
+    cols: 2
+    rows: 2
+    BoxLayout:
+        Label:
+            text: "Площа кухні:"
+            size_hint: .3, None
+            size: 1, 30
+        TextInput:
+            id: kitchen_area_input
+            size_hint: .3, None
+            size: 1, 30
+            hint_text: ''
+            multiline: False
+            input_filter: "int"
+    BoxLayout:
+        Label:
+            text: "Площа кімнат:"
+            size_hint: .3, None
+            size: 1, 30
+        TextInput:
+            id: rooms_area_input
+            size_hint: .3, None
+            size: 1, 30
+            hint_text: ''
+            multiline: False
+    BoxLayout:
+        Label:
+            text: "Стан ремонту:"
+            size_hint: .3, None
+            size: 1, 30
+        Button:
+            id: renovation_status_input
+            size_hint: .3, None
+            size: 1, 30
+            multiline: False
+            on_release: root.renovation_status_dropdown.open(self)
+
+
+<NonResidentialLabel>:
+    orientation: 'vertical'
+    BoxLayout:
+        Label:
+            text: "Призначення:"
+            size_hint: .3, None
+            size: 1, 30
+        TextInput:
+            id: purpose
+            size_hint: .3, None
+            size: 1, 30
+            multiline: False
+
+
+
+<FlatLayout>:
+    BoxLayout:
+        Label:
+            text: "Балкон:"
+            size_hint: .3, None
+            size: 1, 30
+        CheckBox:
+            id: gallery_input
+            size_hint: .3, None
+            size: 1, 30
+            multiline: False
+
+
+<MansionLayout>:
+    BoxLayout:
+        Label:
+            text: "Площа саду:"
+            size_hint: .3, None
+            size: 1, 30
+        TextInput:
+            id: garden_size_input
+            size_hint: .3, None
+            size: 1, 30
+            input_filter: "int"
+            multiline: False
+
+
+<ApartmentLayout>:
+    BoxLayout:
+        Label:
+            text: "Кількість поверхів:"
+            size_hint: .3, None
+            size: 1, 30
+        TextInput:
+            id: floors_input
+            size_hint: .3, None
+            size: 1, 30
+            input_filter: "int"
+            multiline: False
+
+
+<OfficeLayout>:
+    BoxLayout:
+        Label:
+            text: "Кількість поверхів:"
+            size_hint: .3, None
+            size: 1, 30
+        TextInput:
+            id: floors_input
+            size_hint: .3, None
+            size: 1, 30
+            input_filter: "int"
+            multiline: False
+
+<StorageLayout>:
+    BoxLayout:
+        Label:
+            text: "Кількість холодильників:"
+            size_hint: .3, None
+            size: 1, 30
+        TextInput:
+            id: fridge_input
+            size_hint: .3, None
+            size: 1, 30
+            input_filter: "int"
+            multiline: False
+
+
+<ResidentialInfoLabel>:
+    # grid для всіх екземплярів жилої нерухомості
+    cols: 2
+    rows: 2
+    BoxLayout:
+        Label:
+            text: "Площа кухні:"
+            size_hint: .3, None
+            size: 1, 30
+        Label:
+            id: kitchen_area_input
+            size_hint: .3, None
+            size: 1, 30
+    BoxLayout:
+        Label:
+            text: "Площа кімнат:"
+            size_hint: .3, None
+            size: 1, 30
+        Label:
+            id: rooms_area_input
+            size_hint: .3, None
+            size: 1, 30
+    BoxLayout:
+        Label:
+            text: "Стан ремонту:"
+            size_hint: .3, None
+            size: 1, 30
+        Label:
+            id: renovation_status_input
+            size_hint: .3, None
+            size: 1, 30
+
+
+<NonResidentialInfoLabel>:
+    orientation: 'vertical'
+    BoxLayout:
+        Label:
+            text: "Призначення:"
+            size_hint: .3, None
+            size: 1, 30
+        Label:
+            id: purpose
+            size_hint: .3, None
+            size: 1, 30
+
+
+
+<FlatInfoLayout>:
+    BoxLayout:
+        Label:
+            text: "Балкон:"
+            size_hint: .3, None
+            size: 1, 30
+        Label:
+            id: gallery_input
+            size_hint: .3, None
+            size: 1, 30
+
+
+<MansionInfoLayout>:
+    BoxLayout:
+        Label:
+            text: "Площа саду:"
+            size_hint: .3, None
+            size: 1, 30
+        Label:
+            id: garden_size_input
+            size_hint: .3, None
+            size: 1, 30
+
+
+<ApartmentInfoLayout>:
+    BoxLayout:
+        Label:
+            text: "Кількість поверхів:"
+            size_hint: .3, None
+            size: 1, 30
+        Label:
+            id: floors_input
+            size_hint: .3, None
+            size: 1, 30
+
+
+<OfficeInfoLayout>:
+    BoxLayout:
+        Label:
+            text: "Кількість поверхів:"
+            size_hint: .3, None
+            size: 1, 30
+        Label:
+            id: floors_input
+            size_hint: .3, None
+            size: 1, 30
+
+<StorageInfoLayout>:
+    BoxLayout:
+        Label:
+            text: "Кількість холодильників:"
+            size_hint: .3, None
+            size: 1, 30
+        Label:
+            id: fridge_input
+            size_hint: .3, None
+            size: 1, 30
+
+
+<ViewInfoPopup>:
+    # перегля інформіції про квартиру і можливість видалити
+    size_hint: .8, .8
+    BoxLayout:
+        padding: 10
+        spacing: 10
+        orientation: 'vertical'
+
+        BoxLayout:
+            # базові характеристики
+
+            BoxLayout:
+                size_hint: 1, 1
+                orientation: 'vertical'
+                padding: 10
+                spacing: 10
+
+                BoxLayout:
+                    size_hint: 1, .5
+                    Label:
+                        text: "Загальна площа:"
+                        size_hint: root.LABEL_INPUT_RATIO
+                        size: 1, 30
+                        halign: "left"
+                        valign: "middle"
+                        text_size: self.size
+
+                    Label:
+                        id: area_input
+                        size_hint: root.INPUT_LABEL_RATIO
+                        size: 1, 30
+                        halign: "left"
+                        valign: "middle"
+                        text_size: self.size
+                BoxLayout:
+                    size_hint: 1, .5
+                    Label:
+                        text: "Кількість кімнат"
+                        size_hint: root.LABEL_INPUT_RATIO
+                        size: 1, 30
+                        halign: "left"
+                        valign: "middle"
+                        text_size: self.size
+                    Label:
+                        id: rooms_input
+                        size_hint: root.INPUT_LABEL_RATIO
+                        size: 1, 30
+                        hint_text: ''
+                        halign: "left"
+                        valign: "middle"
+                        text_size: self.size
+                BoxLayout:
+                    size_hint: 1, .5
+                    Label:
+                        text: "Адреса розташування:"
+                        size_hint: root.LABEL_INPUT_RATIO
+                        size: 1, 30
+                        halign: "left"
+                        valign: "middle"
+                        text_size: self.size
+                    Label:
+                        id: address_input
+                        size_hint: root.INPUT_LABEL_RATIO
+                        size: 1, 30
+                        halign: "left"
+                        valign: "middle"
+                        text_size: self.size
+                BoxLayout:
+                    size_hint: 1, .5
+                    Label:
+                        text: "Власник:"
+                        size_hint: root.LABEL_INPUT_RATIO
+                        size: 1, 30
+                        halign: "left"
+                        valign: "middle"
+                        text_size: self.size
+                    Label:
+                        id: owner_input
+                        size_hint: root.INPUT_LABEL_RATIO
+                        size: 1, 30
+                        halign: "left"
+                        valign: "middle"
+                        text_size: self.size
+                BoxLayout:
+                    size_hint: 1, .5
+                    Label:
+                        text: "Ціна в євро:"
+                        size_hint: root.LABEL_INPUT_RATIO
+                        size: 1, 30
+                        halign: "left"
+                        valign: "middle"
+                        text_size: self.size
+                    Label:
+                        id: cost_input
+                        size_hint: root.INPUT_LABEL_RATIO
+                        size: 1, 30
+                        halign: "left"
+                        valign: "middle"
+                        text_size: self.size
+
+            AnchorLayout:
+                size_hint: .4, 1
+                Image:
+                    id: image_input
+
+        BoxLayout:
+            # додаткові характеристики/поля для певних класів
+            orientation: 'vertical'
+            id: other_settings
+            spacing: 10
+
+
+            BoxLayout:
+                Button:
+                    text: "Вилучити"
+                    on_release: root._change_to_sold()
+
+
+<CreateClassPopupWindow>:
+    # вспливаюче вікно для створення класу нерухомості
+    size_hint: .8, .8
+
+    BoxLayout:
+        padding: 10
+        spacing: 10
+        orientation: 'vertical'
+
+        BoxLayout:
+            # базові характеристики
+
+            BoxLayout:
+                size_hint: 1, 1
+                orientation: 'vertical'
+                padding: 10
+                spacing: 10
+
+                BoxLayout:
+                    size_hint: 1, .5
+                    Label:
+                        text: "Загальна площа:"
+                        size_hint: root.LABEL_INPUT_RATIO
+                        size: 1, 30
+                        halign: "left"
+                        valign: "middle"
+                        text_size: self.size
+
+                    TextInput:
+                        id: area_input
+                        size_hint: root.INPUT_LABEL_RATIO
+                        size: 1, 30
+                        hint_text: ''
+                        multiline: False
+                        input_filter: "int"
+                BoxLayout:
+                    size_hint: 1, .5
+                    Label:
+                        text: "Кількість кімнат:"
+                        size_hint: root.LABEL_INPUT_RATIO
+                        size: 1, 30
+                        halign: "left"
+                        valign: "middle"
+                        text_size: self.size
+                    TextInput:
+                        id: rooms_input
+                        size_hint: root.INPUT_LABEL_RATIO
+                        size: 1, 30
+                        hint_text: ''
+                        multiline: False
+                        input_filter: "int"
+                BoxLayout:
+                    size_hint: 1, .5
+                    Label:
+                        text: "Адреса розташування:"
+                        size_hint: root.LABEL_INPUT_RATIO
+                        size: 1, 30
+                        halign: "left"
+                        valign: "middle"
+                        text_size: self.size
+                    TextInput:
+                        id: address_input
+                        size_hint: root.INPUT_LABEL_RATIO
+                        size: 1, 30
+                        hint_text: ''
+                        multiline: False
+                BoxLayout:
+                    size_hint: 1, .5
+                    Label:
+                        text: "Власник:"
+                        size_hint: root.LABEL_INPUT_RATIO
+                        size: 1, 30
+                        halign: "left"
+                        valign: "middle"
+                        text_size: self.size
+                    TextInput:
+                        id: owner_input
+                        size_hint: root.INPUT_LABEL_RATIO
+                        size: 1, 30
+                        hint_text: ''
+                        multiline: False
+                BoxLayout:
+                    size_hint: 1, .5
+                    Label:
+                        text: "Ціна в євро:"
+                        size_hint: root.LABEL_INPUT_RATIO
+                        size: 1, 30
+                        halign: "left"
+                        valign: "middle"
+                        text_size: self.size
+
+                    TextInput:
+                        id: cost_input
+                        size_hint: root.INPUT_LABEL_RATIO
+                        size: 1, 30
+                        hint_text: ''
+                        multiline: False
+                        input_filter: "int"
+
+            AnchorLayout:
+                size_hint: .3, 1
+                Image:
+                    id: image_input
+
+        BoxLayout:
+            # додаткові характеристики/поля для певних класів
+            orientation: 'vertical'
+            id: other_settings
+            spacing: 10
+            Button:
+                text: 'Додати нерухомість'
+                on_press: root.create_property()

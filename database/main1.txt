@@ -1,0 +1,331 @@
+[
+    {
+        "id": 1,
+        "add_date": "2024/10/30/17:37",
+        "type": "Flat",
+        "area": 120,
+        "rooms": 3,
+        "address": "Львів 12, 8",
+        "owner": "Володимир",
+        "cost": 120000,
+        "status": 0,
+        "image": "images/Flat/flat1.jpg",
+        "additional_info": {
+            "kitchen_area": 20,
+            "rooms_area": [
+                12,
+                30,
+                20
+            ],
+            "renovation_status": "Косметичний",
+            "gallery": false
+        },
+        "sell_date": "2024/11/16/10:33"
+    },
+    {
+        "id": 2,
+        "add_date": "2024/10/30/22:14",
+        "type": "Office",
+        "area": 200,
+        "rooms": 2,
+        "address": "Львів 34",
+        "owner": "Олег",
+        "cost": 120000,
+        "status": 0,
+        "image": "images/Office/Office1.jpg",
+        "additional_info": {
+            "purpose": "Невелика IT компанія",
+            "floors": 1
+        },
+        "sell_date": "2024/11/15/17:44"
+    },
+    {
+        "id": 3,
+        "add_date": "2024/10/30/22:19",
+        "type": "Storage",
+        "area": 120,
+        "rooms": 1,
+        "address": "Городок 101",
+        "owner": "Олександр",
+        "cost": 124050,
+        "status": 1,
+        "image": "images/Storage/Storage3.jpg",
+        "additional_info": {
+            "purpose": "",
+            "fridge": 0
+        }
+    },
+    {
+        "id": 4,
+        "add_date": "2024/10/30/22:20",
+        "type": "Mansion",
+        "area": 200,
+        "rooms": 4,
+        "address": "Львів 49",
+        "owner": "Олександр",
+        "cost": 180030,
+        "status": 1,
+        "image": "images/Mansion/Mansion1.jpg",
+        "additional_info": {
+            "kitchen_area": 20,
+            "rooms_area": [
+                12,
+                30,
+                20,
+                20
+            ],
+            "renovation_status": "Євроремонт",
+            "garden_size": "20"
+        }
+    },
+    {
+        "id": 5,
+        "add_date": "2024/10/30/22:24",
+        "type": "Apartment",
+        "area": 50,
+        "rooms": 1,
+        "address": "Львів 18, 7",
+        "owner": "Назар",
+        "cost": 72000,
+        "status": 0,
+        "image": "images/Apartment/Apartament4.jpg",
+        "additional_info": {
+            "kitchen_area": 20,
+            "rooms_area": [
+                20
+            ],
+            "renovation_status": "Капітальний",
+            "floors": "1"
+        },
+        "sell_date": "2024/11/13/07:13"
+    },
+    {
+        "id": 6,
+        "add_date": "2024/10/30/22:25",
+        "type": "Office",
+        "area": 240,
+        "rooms": 5,
+        "address": "Львів 20, 3",
+        "owner": "Володимир",
+        "cost": 230010,
+        "status": 1,
+        "image": "images/Office/Office1.jpg",
+        "additional_info": {
+            "purpose": "",
+            "floors": 3
+        }
+    },
+    {
+        "id": 7,
+        "add_date": "2024/10/30/22:28",
+        "type": "Mansion",
+        "area": 120,
+        "rooms": 3,
+        "address": "Львів 99",
+        "owner": "Оксана",
+        "cost": 125000,
+        "status": 1,
+        "image": "images/Mansion/Mansion1.jpg",
+        "additional_info": {
+            "kitchen_area": 15,
+            "rooms_area": [
+                20,
+                30,
+                20
+            ],
+            "renovation_status": "Косметичний",
+            "garden_size": "20"
+        }
+    },
+    {
+        "id": 8,
+        "add_date": "2024/10/30/22:28",
+        "type": "Flat",
+        "area": 30,
+        "rooms": 1,
+        "address": "Львів 8, 23",
+        "owner": "Анастасія",
+        "cost": 50000,
+        "status": 1,
+        "image": "images/Flat/flat2.jpg",
+        "additional_info": {
+            "kitchen_area": 10,
+            "rooms_area": [
+                14
+            ],
+            "renovation_status": "Дизайнерський",
+            "gallery": true
+        }
+    },
+    {
+        "id": 9,
+        "add_date": "2024/10/30/23:33",
+        "type": "Storage",
+        "area": 300,
+        "rooms": 3,
+        "address": "Львів 10",
+        "owner": "Володимир",
+        "cost": 200000,
+        "status": 1,
+        "image": "images/Storage/Storage3.jpg",
+        "additional_info": {
+            "purpose": "Морозильна камера",
+            "fridge": 12
+        }
+    },
+    {
+        "id": 10,
+        "add_date": "2024/11/06/12:13",
+        "type": "Storage",
+        "area": 300,
+        "rooms": 10,
+        "address": "Львів 131",
+        "owner": "Дональд",
+        "cost": 500000,
+        "status": 1,
+        "image": "images/Storage/Storage2.jpg",
+        "additional_info": {
+            "purpose": "Зберігати продукти",
+            "fridge": 50
+        }
+    },
+    {
+        "id": 11,
+        "add_date": "2024/11/06/12:16",
+        "type": "Flat",
+        "area": 25,
+        "rooms": 1,
+        "address": "Львів 18, 18",
+        "owner": "Марта",
+        "cost": 25000,
+        "status": 1,
+        "image": "images/Flat/flat4.jpg",
+        "additional_info": {
+            "kitchen_area": 5,
+            "rooms_area": [
+                15
+            ],
+            "renovation_status": "Дизайнерський",
+            "gallery": true
+        }
+    },
+    {
+        "id": 12,
+        "add_date": "2024/11/06/12:24",
+        "type": "Apartment",
+        "area": 50,
+        "rooms": 1,
+        "address": "Львів 30,",
+        "owner": "Марта",
+        "cost": 50000,
+        "status": 1,
+        "image": "images/Apartment/Apartament4.jpg",
+        "additional_info": {
+            "kitchen_area": 10,
+            "rooms_area": [
+                35
+            ],
+            "renovation_status": "Капітальний",
+            "floors": "1"
+        }
+    },
+    {
+        "id": 13,
+        "add_date": "2024/11/06/12:27",
+        "type": "Office",
+        "area": 300,
+        "rooms": 10,
+        "address": "Львів 55",
+        "owner": "Наталя",
+        "cost": 345000,
+        "status": 1,
+        "image": "images/Office/Office1.jpg",
+        "additional_info": {
+            "purpose": "",
+            "floors": 5
+        }
+    },
+    {
+        "id": 14,
+        "add_date": "2024/11/06/12:47",
+        "type": "Mansion",
+        "area": 320,
+        "rooms": 5,
+        "address": "Львів 92",
+        "owner": "Олег",
+        "cost": 230000,
+        "status": 1,
+        "image": "images/Mansion/Mansion2.jpg",
+        "additional_info": {
+            "kitchen_area": 20,
+            "rooms_area": [
+                20,
+                30,
+                10,
+                20,
+                10
+            ],
+            "renovation_status": "Євроремонт",
+            "garden_size": "30"
+        }
+    },
+    {
+        "id": 15,
+        "add_date": "2024/11/12/19:10",
+        "type": "Office",
+        "area": 120,
+        "rooms": 2,
+        "address": "Львів 9",
+        "owner": "Ігор",
+        "cost": 200000,
+        "status": 1,
+        "image": "images/Office/Office2.jpg",
+        "additional_info": {
+            "purpose": "",
+            "floors": 1
+        }
+    },
+    {
+        "id": 16,
+        "add_date": "2024/11/15/17:43",
+        "type": "Apartment",
+        "area": 200,
+        "rooms": 3,
+        "address": "Львів 98",
+        "owner": "Олег",
+        "cost": 124000,
+        "status": 1,
+        "image": "images/Apartment/Apartament2.jpg",
+        "additional_info": {
+            "kitchen_area": 20,
+            "rooms_area": [
+                20,
+                30,
+                30
+            ],
+            "renovation_status": "Євроремонт",
+            "floors": "2"
+        }
+    },
+    {
+        "id": 17,
+        "add_date": "2024/11/16/10:38",
+        "type": "Mansion",
+        "area": 120,
+        "rooms": 2,
+        "address": "Львів 101",
+        "owner": "Олег",
+        "cost": 50000,
+        "status": 1,
+        "image": "images/Mansion/Mansion3.jpg",
+        "additional_info": {
+            "kitchen_area": 20,
+            "rooms_area": [
+                20,
+                30
+            ],
+            "renovation_status": "Євроремонт",
+            "garden_size": "40"
+        }
+    }
+]

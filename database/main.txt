@@ -1,0 +1,25 @@
+[
+    {
+        "id": 1,
+        "add_date": "2024/11/12/17:50",
+        "type": "Flat",
+        "area": 120,
+        "rooms": 3,
+        "address": "Львів 1",
+        "owner": "Олег",
+        "cost": 70000,
+        "status": 0,
+        "image": "images/Flat/flat1.jpg",
+        "additional_info": {
+            "kitchen_area": 12,
+            "rooms_area": [
+                30,
+                30,
+                30
+            ],
+            "renovation_status": "Капітальний",
+            "gallery": true
+        },
+        "sell_date": "2024/11/12/18:03"
+    }
+]
